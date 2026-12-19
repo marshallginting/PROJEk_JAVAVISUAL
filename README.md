@@ -14,7 +14,9 @@ Nama: Marshall Aria Bima GintinG
 Nim:253303621253
 
 https://docs.google.com/document/d/1B_sxi-n2EpJjqVgkhjaDPZnWCcFYM5pVbKEm8azNgeg/edit?usp=sharing
+
 ![Hasil](HASILTP12.png)
+
 PROJEK_JAVAVISUAL/
 ├── src/
 │   └── com/
