@@ -17,22 +17,18 @@ https://docs.google.com/document/d/1B_sxi-n2EpJjqVgkhjaDPZnWCcFYM5pVbKEm8azNgeg/
 
 ![Hasil](HASILTP12.png)
 
-'''text
+```text
 PROJEK_JAVAVISUAL/
-├── src/
-│   └── com/
-│       └── unpri/
-│           └── charactermanager/
-│               ├── Main.java
-│               ├── model/              <-- JANGAN DIUBAH (cek git diff)
-│               │   ├── Character.java
-│               │   ├── CharacterManager.java
-│               │   └── CharacterType.java
-│               └── view/
-│                   ├── AppTheme.java
-│                   └── MainWindow.java <-- v0.5 (BorderLayout + ScrollPane + BoxLayout + panel tambahan)
-├── README.md
-└── docs/ (atau root repo untuk screenshot)
-    ├── HasilAP16.png
-    └── StrukturAp16.png
-''' 
+└── src/
+    └── com/
+        └── unpri/
+            └── charactermanager/
+                ├── Main.java
+                ├── model/
+                │   ├── Character.java
+                │   ├── CharacterManager.java
+                │   └── CharacterType.java
+                └── view/
+                    ├── AppTheme.java
+                    └── MainWindow.java
+```
